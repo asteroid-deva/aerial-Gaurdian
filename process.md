@@ -90,9 +90,7 @@ If someone hands you a completely different dataset (e.g., tracking thermal wild
 
 2. **Adjust the SAHI Slicing Parameters**:
    The magic of this pipeline is in the slice size. 
-   - If you are flying a drone extremely high up, the objects are microscopic. You should make the slices smaller to prevent downsampling: run `python pipeline.py --slice_height 256 --slice_width 256`. 
-   - If the drone is flying low and the objects are large, SAHI will actually hurt performance because a single person will be cut across 4 different slices. In that case, increase the slice size: `--slice_height 1024 --slice_width 1024` or disable SAHI entirely.
-
+   - If you are flying a drone extremely high up, the objects are microscopic. You should make the slices smaller to prevent downsampling: run `python pipeline.py --slice_height 256 --slice_wid
 3. **Adjust the Overlap**:
    If you notice objects are flickering exactly at the invisible grid lines where the image is sliced, it means the NMS (Non-Maximum Suppression) is struggling to merge boxes. Increase the overlap argument: `--overlap 0.3` (30% overlap). This costs more compute but yields smoother tracking.
 
