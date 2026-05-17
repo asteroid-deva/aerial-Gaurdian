@@ -96,7 +96,3 @@ If someone hands you a completely different dataset (e.g., tracking thermal wild
 3. **Adjust the Overlap**:
    If you notice objects are flickering exactly at the invisible grid lines where the image is sliced, it means the NMS (Non-Maximum Suppression) is struggling to merge boxes. Increase the overlap argument: `--overlap 0.3` (30% overlap). This costs more compute but yields smoother tracking.
 
-4. **Swap the Model Weights**:
-   If you train your own custom YOLOv8 model on a thermal dataset, simply place your `best.pt` file in the folder and run:
-   `python pipeline.py --model best.pt`
-   SAHI and ByteTrack are completely model-agnostic. As long as your model outputs bounding boxes, the rest of the pipeline will work flawlessly.
