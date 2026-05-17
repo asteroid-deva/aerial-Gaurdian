@@ -86,8 +86,4 @@ I wrote a single, cohesive script to orchestrate the pipeline. Here is a breakdo
 If someone hands you a completely different dataset (e.g., tracking thermal wildlife, or counting cars in a 4K traffic camera), here is exactly what you need to change in my code to make it work:
 
 1. **Change the Target Classes**:
-   Look at the COCO dataset mapping (or the mapping of whatever custom model you are using). If you want to track cars and trucks instead of people, change `TARGET_CLASSES = [0]` to `TARGET_CLASSES = [2, 7]`.
-
-2. **Adjust the SAHI Slicing Parameters**:
-   The magic of this pipeline is in the slice size. 
-   - If you are flying a drone extremely high up, the 
+   Look at the COCO dataset mapping (or the mapping of whatever custom model you are using). If you want to track cars and trucks instead of people, change `TARGET_CLASSES = [0]` to `TARGET_CLASSES = [2, 7
