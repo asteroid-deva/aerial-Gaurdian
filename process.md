@@ -79,11 +79,3 @@ I wrote a single, cohesive script to orchestrate the pipeline. Here is a breakdo
 4. **The Bug I Fixed**:
    During the first run, the code crashed because I used the variable `conf` in an f-string instead of `confidence`. I used my internal tools to immediately locate line 107, swap the variable name, and re-run the pipeline seamlessly.
 
----
-
-## 5. How to Adapt This for Different Datasets
-
-If someone hands you a completely different dataset (e.g., tracking thermal wildlife, or counting cars in a 4K traffic camera), here is exactly what you need to change in my code to make it work:
-
-1. **Change the Target Classes**:
-   Look at the COCO dataset mapping (or the mapping of whatever custom model you are using). If you want to track cars and trucks instead of people, change `TARGET_CLASSES = [0]` to `TARGET_CLASSES = [2, 7
