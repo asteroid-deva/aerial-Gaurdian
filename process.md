@@ -92,5 +92,4 @@ If someone hands you a completely different dataset (e.g., tracking thermal wild
    The magic of this pipeline is in the slice size. 
    - If you are flying a drone extremely high up, the objects are microscopic. You should make the slices smaller to prevent downsampling: run `python pipeline.py --slice_height 256 --slice_wid
 3. **Adjust the Overlap**:
-   If you notice objects are flickering exactly at the invisible grid lines where the image is sliced, it means the NMS (Non-Maximum Suppression) is struggling to merge boxes. Increase the overlap argument: `--overlap 0.3` (30% overlap). This costs more compute but yields smoother tracking.
-
+   If you notice objects are flickering exactly at the invisible grid lines where the image is sliced, it means the NMS (Non-Maximum Suppression) is struggling to merge boxes. 
